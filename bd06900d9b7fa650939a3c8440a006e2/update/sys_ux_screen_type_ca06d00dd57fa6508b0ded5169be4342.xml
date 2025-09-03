@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_screen_type">
+    <sys_ux_screen_type action="INSERT_OR_UPDATE">
+        <description/>
+        <name>doc_view</name>
+        <sys_class_name>sys_ux_screen_type</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:43</sys_created_on>
+        <sys_id>ca06d00dd57fa6508b0ded5169be4342</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>doc_view</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>sys_ux_screen_type_ca06d00dd57fa6508b0ded5169be4342</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:43</sys_updated_on>
+    </sys_ux_screen_type>
+    <sys_translated_text action="delete_multiple" query="documentkey=ca06d00dd57fa6508b0ded5169be4342"/>
+</record_update>

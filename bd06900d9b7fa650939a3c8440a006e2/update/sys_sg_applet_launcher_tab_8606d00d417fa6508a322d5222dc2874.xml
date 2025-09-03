@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_applet_launcher_tab">
+    <sys_sg_applet_launcher_tab action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applet_launcher display_value="document template app">0606d00d4c7fa6508d0c1c9596440973</applet_launcher>
+        <icon display_value="Document Approvals">0206d00d6d7fa650853a780384767174</icon>
+        <label>Dcoument Approval</label>
+        <sys_class_name>sys_sg_applet_launcher_tab</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:55</sys_created_on>
+        <sys_id>8606d00d417fa6508a322d5222dc2874</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Dcoument Approval</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>sys_sg_applet_launcher_tab_8606d00d417fa6508a322d5222dc2874</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:55</sys_updated_on>
+    </sys_sg_applet_launcher_tab>
+</record_update>

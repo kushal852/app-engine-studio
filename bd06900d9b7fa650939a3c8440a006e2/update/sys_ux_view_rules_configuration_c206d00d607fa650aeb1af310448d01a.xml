@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_view_rules_configuration">
+    <sys_ux_view_rules_configuration action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Document Approval Workspace View Rules Config</description>
+        <name>Document Approval Workspace</name>
+        <sys_class_name>sys_ux_view_rules_configuration</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:54</sys_created_on>
+        <sys_id>c206d00d607fa650aeb1af310448d01a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Document Approval Workspace</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>sys_ux_view_rules_configuration_c206d00d607fa650aeb1af310448d01a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:54</sys_updated_on>
+    </sys_ux_view_rules_configuration>
+</record_update>

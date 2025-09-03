@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="4206d00dc67fa650e61d9c2fd7fa1960" sys_domain="global" table="x_snc_document_t_0_document_approver" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0606d00d897fa65013c6ebf0fbd4d560</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_document_t_0_document_approver" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4206d00dc67fa650e61d9c2fd7fa1960</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:45</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_document_t_0_document_approver</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4206d00dc67fa650e61d9c2fd7fa1960</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_document_t_0_document_approver</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+            <sys_update_name>sys_ui_form_sections_4206d00dc67fa650e61d9c2fd7fa1960</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:45</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace" name="workspace">a522a042394322101d7984ba29827f7f</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

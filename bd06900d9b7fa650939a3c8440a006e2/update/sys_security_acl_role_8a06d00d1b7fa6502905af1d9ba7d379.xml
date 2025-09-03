@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:51</sys_created_on>
+        <sys_id>8a06d00d1b7fa6502905af1d9ba7d379</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_document_t_0_document_approver.</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_security_acl display_value="x_snc_document_t_0_document_approver">ca06d00d187fa650aeaa9c3e988eeb7d</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_8a06d00d1b7fa6502905af1d9ba7d379</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:51</sys_updated_on>
+        <sys_user_role display_value="x_snc_document_t_0.approver" name="x_snc_document_t_0.approver">1e06140dac7fa65022b3fc646e2caf08</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="m2m_search_context_config_search_source">
+    <m2m_search_context_config_search_source action="INSERT_OR_UPDATE">
+        <order>200</order>
+        <search_context_config display_value="Document Approvals Search">da06d00dcc7fa650e9f8f424e9bad6fd</search_context_config>
+        <source display_value="Document Approval Category">1a06d00dc67fa650218b4dd29fc247fd</source>
+        <sys_class_name>m2m_search_context_config_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:42</sys_created_on>
+        <sys_id>9206d00dc67fa650e682225a6c981cfd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>m2m_search_context_config_search_source_9206d00dc67fa650e682225a6c981cfd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:42</sys_updated_on>
+    </m2m_search_context_config_search_source>
+</record_update>

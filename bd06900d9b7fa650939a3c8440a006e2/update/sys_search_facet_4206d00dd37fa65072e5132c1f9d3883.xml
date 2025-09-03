@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_facet">
+    <sys_search_facet action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_facet_name>sn_doc_approval_document_approval.approval_category</ais_facet_name>
+        <label>Category</label>
+        <name>Category</name>
+        <option_limit>10</option_limit>
+        <order>50</order>
+        <search_context_config display_value="Document Approval Portal Search Configuration">0606d00d2a7fa65065f6dcb6e1c7c383</search_context_config>
+        <sys_class_name>sys_search_facet</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:51</sys_created_on>
+        <sys_id>4206d00dd37fa65072e5132c1f9d3883</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>sn_doc_approval_document_approval.approval_category</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>sys_search_facet_4206d00dd37fa65072e5132c1f9d3883</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:51</sys_updated_on>
+        <type/>
+    </sys_search_facet>
+</record_update>

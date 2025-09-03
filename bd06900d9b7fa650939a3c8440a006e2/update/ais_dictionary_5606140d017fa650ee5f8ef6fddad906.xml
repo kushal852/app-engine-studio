@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_dictionary">
+    <ais_dictionary action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <auto_refresh>720</auto_refresh>
+        <blocked_field/>
+        <case_sensitive>true</case_sensitive>
+        <data_source>sn_doc_approval_document_approval</data_source>
+        <derived>true</derived>
+        <field/>
+        <label>Document Approval Search Profile Default Spell Check Dictionary</label>
+        <last_derived>2025-09-03 13:07:06</last_derived>
+        <locale>en</locale>
+        <name>x_snc_document_t_0_document_approval_sea</name>
+        <publish_id>ba8c994e-6295-48de-a364-4b780888c8b3</publish_id>
+        <punctuation_sensitive>true</punctuation_sensitive>
+        <state>PUBLISHED</state>
+        <sys_class_name>ais_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:57</sys_created_on>
+        <sys_id>5606140d017fa650ee5f8ef6fddad906</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_document_t_0_document_approval_sea</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>ais_dictionary_5606140d017fa650ee5f8ef6fddad906</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:57</sys_updated_on>
+        <type>SPELLCHECK</type>
+    </ais_dictionary>
+</record_update>

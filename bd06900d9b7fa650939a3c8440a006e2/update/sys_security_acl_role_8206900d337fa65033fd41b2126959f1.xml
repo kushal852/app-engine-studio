@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:57</sys_created_on>
+        <sys_id>8206900d337fa65033fd41b2126959f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>8606d00d487fa65086f7384d3087ac7a.x_snc_document_t_0.submitter</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_security_acl display_value="8606d00d487fa65086f7384d3087ac7a">4a06d00d757fa650e803f8e775f4dc7a</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_8206900d337fa65033fd41b2126959f1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:57</sys_updated_on>
+        <sys_user_role display_value="x_snc_document_t_0.submitter" name="x_snc_document_t_0.submitter">5206140d377fa650867c7f9f5c2ad609</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

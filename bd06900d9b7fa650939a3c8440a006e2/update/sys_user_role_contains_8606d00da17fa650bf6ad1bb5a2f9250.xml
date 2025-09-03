@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_snc_document_t_0.approver" name="x_snc_document_t_0.approver">1e06140dac7fa65022b3fc646e2caf08</contains>
+        <role display_value="x_snc_document_t_0.admin" name="x_snc_document_t_0.admin">d606140da87fa650f2994a8bebb55909</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:46</sys_created_on>
+        <sys_id>8606d00da17fa650bf6ad1bb5a2f9250</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>sys_user_role_contains_8606d00da17fa650bf6ad1bb5a2f9250</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:46</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

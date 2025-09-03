@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="4a06d00d8d7fa650dde878205d96eb5f" sys_domain="global" table="x_snc_document_t_0_document_approver" version="3" view="workspace">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>document.name</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_id>c206d00dae7fa6503012a554e972905c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_id>ca06d00d727fa65046c6ca3248a5025a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>document.submitter</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_id>8e06d00d327fa650c945eab14884b75a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_id>c606d00d5c7fa6507b58f9f27618765b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_id>0206d00d567fa6509beb458e15c5fd5c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>document.approval_category</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_id>0606d00dfe7fa650e2abce1b98b26c5b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>document.sys_created_on</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_id>ce06d00d827fa650247187a7844e7c59</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_id>0e06d00d0b7fa6505c2c40948c196c59</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>document.description</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_id>4606d00d127fa65010ab3c9284fd335a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>comments</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_id>c206d00d177fa65098c4cf0b6d0a7f59</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>activity.xml</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_id>8206d00dbd7fa65004aabbeb7e7f765a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="Activities (filtered)">444ea5c6bf310100e628555b3f0739d6</sys_ui_formatter>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_document_t_0_document_approver" sys_domain="global" view="a522a042394322101d7984ba29827f7f">4a06d00d8d7fa650dde878205d96eb5f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_snc_document_t_0_document_approver</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 10:55:49</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4a06d00d8d7fa650dde878205d96eb5f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_document_t_0_document_approver</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+            <sys_update_name>sys_ui_section_4a06d00d8d7fa650dde878205d96eb5f</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 10:55:49</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Workspace" name="workspace">a522a042394322101d7984ba29827f7f</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

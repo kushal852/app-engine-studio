@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_macroponent">
+    <sys_ux_macroponent action="INSERT_OR_UPDATE">
+        <associated_types/>
+        <bundles/>
+        <category>page</category>
+        <component_dependencies/>
+        <composition>[
+                    {
+                        "definition": {
+                            "id": "f552e6a932780394b6f06c14071aa115",
+                            "type": "MACROPONENT"
+                        },
+                        "elementId": "dashboard_1",
+                        "elementLabel": "Dashboard 1",
+                        "eventMappings": [
+                            
+                        ],
+                        "isHidden": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "preset": null,
+                        "propertyValues": {
+                            "dashboardSysId": {
+                                "binding": {
+                                    "address": [
+                                        "sysId"
+                                    ],
+                                    "category": "props"
+                                },
+                                "type": "CONTEXT_BINDING"
+                            },
+                            "defaultDashboard": {
+                                "type": "JSON_LITERAL",
+                                "value": "9a06d00d747fa6501f87808e8797f4f2"
+                            },
+                            "defaultDrilldowns": {
+                                "type": "JSON_LITERAL",
+                                "value": true
+                            },
+                            "editMode": {
+                                "type": "JSON_LITERAL",
+                                "value": ""
+                            },
+                            "element": {
+                                "type": "JSON_LITERAL",
+                                "value": null
+                            },
+                            "experienceId": {
+                                "binding": {
+                                    "address": [
+                                        "appId"
+                                    ],
+                                    "category": "app"
+                                },
+                                "type": "CONTEXT_BINDING"
+                            },
+                            "filterId": {
+                                "type": "JSON_LITERAL",
+                                "value": null
+                            },
+                            "hideCreateNewButton": {
+                                "type": "JSON_LITERAL",
+                                "value": false
+                            },
+                            "hideDashboardPicker": {
+                                "type": "JSON_LITERAL",
+                                "value": false
+                            },
+                            "hideEditButton": {
+                                "type": "JSON_LITERAL",
+                                "value": false
+                            },
+                            "hideHeader": {
+                                "type": "JSON_LITERAL",
+                                "value": false
+                            },
+                            "hideShareButton": {
+                                "type": "JSON_LITERAL",
+                                "value": false
+                            },
+                            "showPrintPreview": {
+                                "type": "JSON_LITERAL",
+                                "value": false
+                            },
+                            "tabSysId": {
+                                "type": "JSON_LITERAL",
+                                "value": ""
+                            },
+                            "userInfo": {
+                                "binding": {
+                                    "address": [
+                                        "user"
+                                    ],
+                                    "category": "session"
+                                },
+                                "type": "CONTEXT_BINDING"
+                            }
+                        },
+                        "slot": null,
+                        "styles": null
+                    }
+                ]</composition>
+        <da_relay_models/>
+        <data>[
+            {
+                "cachePolicy": null,
+                "definition": {
+                    "id": "84ac0df353211010cbc2ddeeff7b12a6",
+                    "type": "COMPOSITE"
+                },
+                "dependencies": {},
+                "elementId": "look_up_user_1",
+                "elementLabel": "Look Up User 1",
+                "eventMappings": [
+                    
+                ],
+                "inputValues": {
+                    "userSysId": {
+                        "binding": {
+                            "address": [
+                                
+                            ],
+                            "category": "session"
+                        },
+                        "type": "CONTEXT_BINDING"
+                    }
+                },
+                "readEvaluationMode": "EXPLICIT"
+            },
+            {
+                "cachePolicy": null,
+                "definition": {
+                    "id": "b9bac388c3271010ebed34897940ddd8",
+                    "type": "GRAPHQL"
+                },
+                "dependencies": {},
+                "elementId": "canvas_user_session_db_gql_1",
+                "elementLabel": "Canvas_User_Session_DB_GQL 1",
+                "eventMappings": [
+                    
+                ],
+                "inputValues": {},
+                "readEvaluationMode": "EXPLICIT"
+            },
+            {
+                "cachePolicy": null,
+                "definition": {
+                    "id": "ca06d00da97fa650e24794f97d1b387b",
+                    "type": "TRANSFORM"
+                },
+                "dependencies": {},
+                "elementId": "heading_1",
+                "elementLabel": "Heading 1",
+                "eventMappings": [
+                    
+                ],
+                "inputValues": {
+                    "userSessionFirstName": {
+                        "binding": {
+                            "address": [
+                                "canvas_user_session_db_gql_1",
+                                "output",
+                                "data",
+                                "GlideDomain_Query",
+                                "user",
+                                "firstName"
+                            ]
+                        },
+                        "type": "DATA_OUTPUT_BINDING"
+                    }
+                },
+                "readEvaluationMode": "EXPLICIT"
+            },
+            {
+                "cachePolicy": null,
+                "definition": {
+                    "id": "5d46138853231010c495ddeeff7b121d",
+                    "type": "TRANSFORM"
+                },
+                "dependencies": {},
+                "elementId": "now_datetime_1",
+                "elementLabel": "Now DateTime 1",
+                "eventMappings": [
+                    
+                ],
+                "inputValues": {
+                    "days": {
+                        "type": "JSON_LITERAL",
+                        "value": ""
+                    },
+                    "months": {
+                        "type": "JSON_LITERAL",
+                        "value": ""
+                    },
+                    "seconds": {
+                        "type": "JSON_LITERAL",
+                        "value": ""
+                    },
+                    "weeks": {
+                        "type": "JSON_LITERAL",
+                        "value": ""
+                    },
+                    "years": {
+                        "type": "JSON_LITERAL",
+                        "value": ""
+                    }
+                },
+                "readEvaluationMode": "EAGER"
+            },
+            {
+                "cachePolicy": null,
+                "definition": {
+                    "id": "4206d00dc67fa65084eebbc20f241b7e",
+                    "type": "TRANSFORM"
+                },
+                "dependencies": {},
+                "elementId": "drilldown_list_title_internationalization_support_1",
+                "elementLabel": "Drill-down list title internationalization support 1",
+                "eventMappings": [
+                    
+                ],
+                "inputValues": {},
+                "readEvaluationMode": "EAGER"
+            }
+        ]</data>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <dispatched_events>c206d00dfd7fa6501a4e3955d6dfdc26</dispatched_events>
+        <ext_controller_dep/>
+        <extends display_value="Page Template">19be392623033300f4b4c50947bf65ba</extends>
+        <extension_point/>
+        <form_factors/>
+        <handled_events/>
+        <interactions/>
+        <interfaces/>
+        <internal_event_mappings>{
+            "x_snc_document_t_0.VIEW_ALL_CLICKED": [
+                {
+                    "broker": null,
+                    "clientScript": {
+                        "sysId": "c44870aa770120109837b73aba1061c5"
+                    },
+                    "conditional": null,
+                    "declarativeAction": null,
+                    "event": null,
+                    "operation": null,
+                    "targetId": "ckisfggsgjaaaaffhhddghhyppgeeajvp",
+                    "type": "CLIENT_SCRIPT"
+                }
+            ]
+        }</internal_event_mappings>
+        <layout>{
+            "default": {
+                "children": null,
+                "isInline": null,
+                "items": [
+                    {
+                        "element_id": "dashboard_1",
+                        "styles": {}
+                    }
+                ],
+                "root": null,
+                "rules": null,
+                "styles": {
+                    "grid-gap": "var(--now-static-space--lg)",
+                    "grid-template-areas": "\"main\"",
+                    "grid-template-columns": "1fr",
+                    "grid-template-rows": "minmax(400px,auto)",
+                    "height": "100%"
+                },
+                "templateId": "28bde4cd53431010e6bcddeeff7b12cc",
+                "type": "grid"
+            },
+            "version": "3.0.0"
+        }</layout>
+        <macroponent_dependencies/>
+        <name>Home</name>
+        <output_prop_mapping/>
+        <props>[
+            
+        ]</props>
+        <required_translations>[ ]</required_translations>
+        <root_component/>
+        <root_component_config>{}</root_component_config>
+        <root_component_definition/>
+        <schema_version>1.0.0</schema_version>
+        <state_persistence_config/>
+        <state_properties>[
+            
+        ]</state_properties>
+        <style_config/>
+        <sys_class_name>sys_ux_macroponent</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:41</sys_created_on>
+        <sys_id>0606d00dfd7fa650aabd654fc0b7b22e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Home</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>sys_ux_macroponent_0606d00dfd7fa650aabd654fc0b7b22e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:41</sys_updated_on>
+    </sys_ux_macroponent>
+    <sys_translated_text action="delete_multiple" query="documentkey=0606d00dfd7fa650aabd654fc0b7b22e"/>
+</record_update>

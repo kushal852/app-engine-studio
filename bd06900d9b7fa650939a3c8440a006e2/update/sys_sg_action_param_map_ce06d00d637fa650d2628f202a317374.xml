@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_action_param_map">
+    <sys_sg_action_param_map action="INSERT_OR_UPDATE">
+        <button display_value="Reject document">8206d00d767fa65048d391547c73c275</button>
+        <item_parameter display_value="comments">4a06d00d1a7fa65023fdc43a36a97474</item_parameter>
+        <sys_class_name>sys_sg_action_param_map</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:52</sys_created_on>
+        <sys_id>ce06d00d637fa650d2628f202a317374</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>4a06d00d1a7fa65023fdc43a36a97474</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>sys_sg_action_param_map_ce06d00d637fa650d2628f202a317374</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:52</sys_updated_on>
+        <ui_parameter display_value="Reason for rejecting">c606d00dc27fa65092421da296bf1f76</ui_parameter>
+    </sys_sg_action_param_map>
+</record_update>

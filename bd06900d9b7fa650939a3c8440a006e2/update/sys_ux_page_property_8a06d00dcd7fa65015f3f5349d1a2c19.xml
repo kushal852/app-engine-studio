@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>UX View Rule Configuration ID</description>
+        <name>viewRuleConfigId</name>
+        <page display_value="document template app Workspace">d206140d327fa65019a761a918012808</page>
+        <required_translations>[]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:57</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>8a06d00dcd7fa65015f3f5349d1a2c19</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>viewRuleConfigId</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>sys_ux_page_property_8a06d00dcd7fa65015f3f5349d1a2c19</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:57</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_snc_document_t_0.d206140d327fa65019a761a918012808.root.viewRuleConfigId</unique_name>
+        <value>c206d00d607fa650aeb1af310448d01a</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=8a06d00dcd7fa65015f3f5349d1a2c19"/>
+</record_update>

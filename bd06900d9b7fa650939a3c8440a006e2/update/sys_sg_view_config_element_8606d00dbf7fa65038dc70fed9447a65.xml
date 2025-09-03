@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_view_config_element">
+    <sys_sg_view_config_element action="INSERT_OR_UPDATE">
+        <creation_method/>
+        <name>text_08_element</name>
+        <sys_class_name>sys_sg_view_config_element</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:44</sys_created_on>
+        <sys_id>8606d00dbf7fa65038dc70fed9447a65</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>text_08_element</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>sys_sg_view_config_element_8606d00dbf7fa65038dc70fed9447a65</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:44</sys_updated_on>
+        <view_config display_value="Document Approvals View Config">4606d00d247fa6507ce1a519be84326f</view_config>
+        <view_template_slot display_value="text_08">8a06d00d6d7fa65033afd6a3e93b1764</view_template_slot>
+    </sys_sg_view_config_element>
+</record_update>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_template_predicate">
+    <sys_ux_composite_data_template_predicate action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="v_search_genius_result">model=!!!sys_id_617!!!^EQ<item endquery="false" field="model" goto="false" newquery="false" operator="=" or="false" value="!!!sys_id_617!!!"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <custom_condition/>
+        <custom_field_list/>
+        <field_list>columns.var__m_sys_search_genius_result_field_!!!sys_id_617!!!.name,columns.var__m_sys_search_genius_result_field_!!!sys_id_617!!!.number,columns.var__m_sys_search_genius_result_field_!!!sys_id_617!!!.description,columns.var__m_sys_search_genius_result_field_!!!sys_id_617!!!.submitter,columns.var__m_sys_search_genius_result_field_!!!sys_id_617!!!.status,columns.var__m_sys_search_genius_result_field_!!!sys_id_617!!!.approval_category</field_list>
+        <name>Document Approval Genius Result</name>
+        <order>100</order>
+        <predicate_bundle display_value="Document Approval Search Bundle">ca06d00d6a7fa650b213e37fa6d7b027</predicate_bundle>
+        <required_roles/>
+        <sys_class_name>sys_ux_composite_data_template_predicate</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:42</sys_created_on>
+        <sys_id>8206d00dd27fa650de49e2115d40f127</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Document Approval Genius Result</sys_name>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>sys_ux_composite_data_template_predicate_8206d00dd27fa650de49e2115d40f127</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:42</sys_updated_on>
+        <table>v_search_genius_result</table>
+        <ux_template display_value="Document Approval Genius Result">4e06d00d917fa650076a623ae4567528</ux_template>
+    </sys_ux_composite_data_template_predicate>
+</record_update>

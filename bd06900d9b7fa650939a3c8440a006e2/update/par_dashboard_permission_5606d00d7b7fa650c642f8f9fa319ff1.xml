@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>false</can_share>
+        <can_write>true</can_write>
+        <dashboard display_value="Document Approvals">9a06d00d747fa6501f87808e8797f4f2</dashboard>
+        <group/>
+        <owner>false</owner>
+        <role display_value="x_snc_document_t_0.approver" name="x_snc_document_t_0.approver">1e06140dac7fa65022b3fc646e2caf08</role>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 10:55:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5606d00d7b7fa650c642f8f9fa319ff1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>9a06d00d747fa6501f87808e8797f4f2</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="document template app" source="x_snc_document_t_0">bd06900d9b7fa650939a3c8440a006e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="document template app">bd06900d9b7fa650939a3c8440a006e2</sys_scope>
+        <sys_update_name>par_dashboard_permission_5606d00d7b7fa650c642f8f9fa319ff1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 10:55:51</sys_updated_on>
+        <user/>
+    </par_dashboard_permission>
+</record_update>
