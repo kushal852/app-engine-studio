@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allow write for records in x_snc_usingnewly_0_test_table_extension, for users with role x_snc_createfrom_0.admin.</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_snc_usingnewly_0_test_table_extension</name>
+        <operation display_value="write">write</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 09:27:44</sys_created_on>
+        <sys_id>0b592ab03c4ccf90cd7fe85f63fd6279</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_usingnewly_0_test_table_extension</sys_name>
+        <sys_package display_value="usingnewlycreatedtemplate" source="x_snc_usingnewly_0">c3592ab0924ccf902ccfb3e76a2de16f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="usingnewlycreatedtemplate">c3592ab0924ccf902ccfb3e76a2de16f</sys_scope>
+        <sys_update_name>sys_security_acl_0b592ab03c4ccf90cd7fe85f63fd6279</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 09:27:44</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>
