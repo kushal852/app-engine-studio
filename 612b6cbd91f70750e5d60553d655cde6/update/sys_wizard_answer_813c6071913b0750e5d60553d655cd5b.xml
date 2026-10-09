@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>extended_From_Application_Table</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>extended_From_Application_Table</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Base Configuration Item" name="Base Configuration Item">199593ba809303101042ff9b079e225c</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-08 12:50:15</sys_created_on>
+        <sys_id>813c6071913b0750e5d60553d655cd5b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>extended_From_Application_Table</sys_name>
+        <sys_package display_value="Customized_App_test_1" source="x_snc_customized_0">612b6cbd91f70750e5d60553d655cde6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Customized_App_test_1">612b6cbd91f70750e5d60553d655cde6</sys_scope>
+        <sys_update_name>sys_wizard_answer_813c6071913b0750e5d60553d655cd5b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-08 12:50:15</sys_updated_on>
+        <table/>
+        <target_url>x_snc_customized_0_extended_from_application_table.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>

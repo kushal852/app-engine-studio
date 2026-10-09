@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Configuration Management (CMDB)" source="com.snc.cmdb">c3855b7a809303101042ff9b079e22c0</dependency>
+        <min_version>1.1</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-08 12:50:17</sys_created_on>
+        <sys_id>6d3ca071913b0750e5d60553d655cd8b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Customized_App_test_1" source="x_snc_customized_0">612b6cbd91f70750e5d60553d655cde6</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-08 12:50:17</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

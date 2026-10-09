@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="0edba031913b0750e5d60553d655cda3" label="excel_sheet" max_length="40" name="x_snc_customized_0_excel_sheet" type="collection">
+        <element label="Sample Excel File" max_length="40" name="sample_excel_file" type="boolean"/>
+    </element>
+</database>
